@@ -126,6 +126,18 @@ export function LoginPage({ onLoggedIn }: LoginPageProps) {
           </button>
         </form>
 
+        <div className="login-demo">
+          <p className="login-demo-title">Tài khoản admin dùng thử</p>
+          <p className="login-demo-row">
+            <span>Email:</span>
+            <code>anh.nq235263@sis.hust.edu.vn</code>
+          </p>
+          <p className="login-demo-row">
+            <span>Mật khẩu:</span>
+            <code>Admin@2026</code>
+          </p>
+        </div>
+
         <p className="login-hint">
           Hệ thống phân quyền theo vai trò (RBAC) · Bài tập IT4409
         </p>
